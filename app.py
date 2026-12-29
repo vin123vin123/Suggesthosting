@@ -5,9 +5,9 @@ from flask import Flask, request, render_template_string, Response
 from pymongo import MongoClient
 
 # Read secrets safely from Render Environment Variables
-GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-MONGO_URI = os.environ.get("MONGO_URI", "").strip()
-CUSTOM_DOMAIN = os.environ.get("CUSTOM_DOMAIN", "").strip().lower()  # e.g., yourname.freeddns.org
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", " ").strip()
+MONGO_URI = os.environ.get("MONGO_URI", " ").strip()
+CUSTOM_DOMAIN = os.environ.get("CUSTOM_DOMAIN", " ").strip().lower()  # e.g., yourname.freeddns.org
 
 app = Flask(__name__)
 
